@@ -23,10 +23,6 @@ Welcome to **MZADI** — an independent game development studio from Pakistan, b
 - **Project Katarnak** – An ambitious open-world survival adventure.
 - Experimental game development projects and prototypes.
 
-### 🌐 Find Us
-- 🌍 Website: https://mzadigamesofficial.vercel.app/
-- 📧 Email: mzadigamesofficial@gmail.com
-
 ---
 
 ### 💬 Our Vision
