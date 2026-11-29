@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hey, We're MZADI!
 
-<!--
-**mzadigames/mzadigames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎮 Independent Game Development | Technology | Innovation
 
-Here are some ideas to get you started:
+Welcome to **MZADI** — an independent game development studio from Pakistan, building immersive worlds and interactive experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What We Do
+- 🎮 Game Development
+- 🌍 Open-World & Survival Games
+- ⚔️ Gameplay Mechanics & Systems
+- 🎨 3D Art, Animation & VFX
+- 🤖 Exploring AI & Interactive Technologies
+
+### 🛠️ Our Tech Stack
+- Unreal Engine 5
+- Unity
+- Blender
+- C++
+- C#
+- Python
+
+### 🎯 Current Projects
+- **Project Katarnak** – An ambitious open-world survival adventure.
+- Experimental game development projects and prototypes.
+
+### 🌐 Find Us
+- 🌍 Website: https://mzadigamesofficial.vercel.app/
+- 📧 Email: mzadigamesofficial@gmail.com
+
+---
+
+### 💬 Our Vision
+
+"Building worlds beyond imagination."
+
+🇵🇰 **Made in Pakistan. Built for the World.**
+
+© MZADI Games
