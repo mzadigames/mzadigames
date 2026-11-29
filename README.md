@@ -1,4 +1,4 @@
-# 👋 Hey, We're MZADI!
+# 👋 Hey, I'm MZADI!
 
 ### 🎮 Independent Game Development | Technology | Innovation
 
